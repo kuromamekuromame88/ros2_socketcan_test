@@ -1,0 +1,17 @@
+/root/ros2_ws/install/can_test/lib/can_test/can_node
+/root/ros2_ws/install/can_test/share/ament_index/resource_index/package_run_dependencies/can_test
+/root/ros2_ws/install/can_test/share/ament_index/resource_index/parent_prefix_path/can_test
+/root/ros2_ws/install/can_test/share/can_test/environment/ament_prefix_path.sh
+/root/ros2_ws/install/can_test/share/can_test/environment/ament_prefix_path.dsv
+/root/ros2_ws/install/can_test/share/can_test/environment/path.sh
+/root/ros2_ws/install/can_test/share/can_test/environment/path.dsv
+/root/ros2_ws/install/can_test/share/can_test/local_setup.bash
+/root/ros2_ws/install/can_test/share/can_test/local_setup.fish
+/root/ros2_ws/install/can_test/share/can_test/local_setup.sh
+/root/ros2_ws/install/can_test/share/can_test/local_setup.zsh
+/root/ros2_ws/install/can_test/share/can_test/local_setup.dsv
+/root/ros2_ws/install/can_test/share/can_test/package.dsv
+/root/ros2_ws/install/can_test/share/ament_index/resource_index/packages/can_test
+/root/ros2_ws/install/can_test/share/can_test/cmake/can_testConfig.cmake
+/root/ros2_ws/install/can_test/share/can_test/cmake/can_testConfig-version.cmake
+/root/ros2_ws/install/can_test/share/can_test/package.xml

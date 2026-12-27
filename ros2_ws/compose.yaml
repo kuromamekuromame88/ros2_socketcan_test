@@ -1,0 +1,16 @@
+services:
+  ros2:
+    image: ros:lyrical
+    container_name: ros2socketcantest
+
+    network_mode: host
+
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+
+    volumes:
+      - ./:/root/ros2_ws
+
+    stdin_open: true
+    tty: true

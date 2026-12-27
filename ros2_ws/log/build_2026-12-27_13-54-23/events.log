@@ -1,0 +1,106 @@
+[0.000000] (-) TimerEvent: {}
+[0.000172] (can_test) JobQueued: {'identifier': 'can_test', 'dependencies': OrderedDict()}
+[0.000389] (can_test) JobStarted: {'identifier': 'can_test'}
+[0.014343] (can_test) JobProgress: {'identifier': 'can_test', 'progress': 'cmake'}
+[0.014689] (can_test) Command: {'cmd': ['/usr/bin/cmake', '/root/ros2_ws/src/can_test', '-DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/can_test'], 'cwd': '/root/ros2_ws/build/can_test', 'env': OrderedDict({'HOSTNAME': 'taisei-DX-T5', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/lib', 'HOME': '/root', 'OLDPWD': '/root', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'lyrical', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/lyrical', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/root/ros2_ws/build/can_test', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical'}), 'shell': False}
+[0.061028] (can_test) StdoutLine: {'line': b'-- The C compiler identification is GNU 15.2.0\n'}
+[0.099766] (-) TimerEvent: {}
+[0.116060] (can_test) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 15.2.0\n'}
+[0.122673] (can_test) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.185969] (can_test) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.199866] (-) TimerEvent: {}
+[0.201458] (can_test) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.201634] (can_test) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.201894] (can_test) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.211439] (can_test) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.283185] (can_test) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.294434] (can_test) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.294603] (can_test) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.295001] (can_test) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.299981] (-) TimerEvent: {}
+[0.307476] (can_test) StdoutLine: {'line': b'-- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)\n'}
+[0.400073] (-) TimerEvent: {}
+[0.500332] (-) TimerEvent: {}
+[0.527988] (can_test) StdoutLine: {'line': b'-- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)\n'}
+[0.569589] (can_test) StdoutLine: {'line': b'-- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)\n'}
+[0.580885] (can_test) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)\n'}
+[0.600399] (-) TimerEvent: {}
+[0.600882] (can_test) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.616650] (can_test) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.689524] (can_test) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)\n'}
+[0.692641] (can_test) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.700510] (-) TimerEvent: {}
+[0.728569] (can_test) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.800645] (-) TimerEvent: {}
+[0.801181] (can_test) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.900746] (-) TimerEvent: {}
+[0.902302] (can_test) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.903454] (can_test) StdoutLine: {'line': b'-- Found Threads: TRUE\n'}
+[0.993142] (can_test) StdoutLine: {'line': b'-- Configuring done (1.0s)\n'}
+[1.000846] (-) TimerEvent: {}
+[1.002981] (can_test) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.021554] (can_test) StdoutLine: {'line': b'-- Build files have been written to: /root/ros2_ws/build/can_test\n'}
+[1.027472] (can_test) CommandEnded: {'returncode': 0}
+[1.028289] (can_test) JobProgress: {'identifier': 'can_test', 'progress': 'build'}
+[1.028310] (can_test) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/ros2_ws/build/can_test', '--', '-j8', '-l8'], 'cwd': '/root/ros2_ws/build/can_test', 'env': OrderedDict({'HOSTNAME': 'taisei-DX-T5', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/lib', 'HOME': '/root', 'OLDPWD': '/root', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'lyrical', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/lyrical', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/root/ros2_ws/build/can_test', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical'}), 'shell': False}
+[1.075281] (can_test) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/can_node.dir/src/can_node.cpp.o\x1b[0m\n'}
+[1.100970] (-) TimerEvent: {}
+[1.201333] (-) TimerEvent: {}
+[1.301602] (-) TimerEvent: {}
+[1.401905] (-) TimerEvent: {}
+[1.502235] (-) TimerEvent: {}
+[1.602576] (-) TimerEvent: {}
+[1.702856] (-) TimerEvent: {}
+[1.803086] (-) TimerEvent: {}
+[1.903331] (-) TimerEvent: {}
+[2.003607] (-) TimerEvent: {}
+[2.103890] (-) TimerEvent: {}
+[2.204127] (-) TimerEvent: {}
+[2.304315] (-) TimerEvent: {}
+[2.404549] (-) TimerEvent: {}
+[2.504812] (-) TimerEvent: {}
+[2.605052] (-) TimerEvent: {}
+[2.705292] (-) TimerEvent: {}
+[2.805529] (-) TimerEvent: {}
+[2.905770] (-) TimerEvent: {}
+[3.006009] (-) TimerEvent: {}
+[3.106314] (-) TimerEvent: {}
+[3.206611] (-) TimerEvent: {}
+[3.306906] (-) TimerEvent: {}
+[3.407141] (-) TimerEvent: {}
+[3.507433] (-) TimerEvent: {}
+[3.607666] (-) TimerEvent: {}
+[3.707948] (-) TimerEvent: {}
+[3.808229] (-) TimerEvent: {}
+[3.908542] (-) TimerEvent: {}
+[4.008844] (-) TimerEvent: {}
+[4.109101] (-) TimerEvent: {}
+[4.209403] (-) TimerEvent: {}
+[4.221658] (can_test) StdoutLine: {'line': b'[100%] \x1b[1m\x1b[32mLinking CXX executable can_node\x1b[0m\n'}
+[4.309538] (-) TimerEvent: {}
+[4.359179] (can_test) StdoutLine: {'line': b'[100%] Built target can_node\n'}
+[4.367894] (can_test) CommandEnded: {'returncode': 0}
+[4.368749] (can_test) JobProgress: {'identifier': 'can_test', 'progress': 'install'}
+[4.375044] (can_test) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/ros2_ws/build/can_test'], 'cwd': '/root/ros2_ws/build/can_test', 'env': OrderedDict({'HOSTNAME': 'taisei-DX-T5', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/lib', 'HOME': '/root', 'OLDPWD': '/root', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'lyrical', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/lyrical', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/root/ros2_ws/build/can_test', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical'}), 'shell': False}
+[4.380473] (can_test) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.380610] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/lib/can_test/can_node\n'}
+[4.380950] (can_test) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/root/ros2_ws/install/can_test/lib/can_test/can_node" to ""\n'}
+[4.381056] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/ament_index/resource_index/package_run_dependencies/can_test\n'}
+[4.381183] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/ament_index/resource_index/parent_prefix_path/can_test\n'}
+[4.381335] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/environment/ament_prefix_path.sh\n'}
+[4.381423] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/environment/ament_prefix_path.dsv\n'}
+[4.381506] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/environment/path.sh\n'}
+[4.381593] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/environment/path.dsv\n'}
+[4.381680] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/local_setup.bash\n'}
+[4.381772] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/local_setup.fish\n'}
+[4.381869] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/local_setup.sh\n'}
+[4.381970] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/local_setup.zsh\n'}
+[4.382052] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/local_setup.dsv\n'}
+[4.382150] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/package.dsv\n'}
+[4.382266] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/ament_index/resource_index/packages/can_test\n'}
+[4.382379] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/cmake/can_testConfig.cmake\n'}
+[4.382463] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/cmake/can_testConfig-version.cmake\n'}
+[4.382546] (can_test) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/can_test/share/can_test/package.xml\n'}
+[4.384164] (can_test) CommandEnded: {'returncode': 0}
+[4.399471] (can_test) JobEnded: {'identifier': 'can_test', 'rc': 0}
+[4.400004] (-) EventReactorShutdown: {}

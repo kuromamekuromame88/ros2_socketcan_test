@@ -1,0 +1,49 @@
+-- The C compiler identification is GNU 15.2.0
+-- The CXX compiler identification is GNU 15.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+-- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (1.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/ros2_ws/build/can_test
+[ 50%] [32mBuilding CXX object CMakeFiles/can_node.dir/src/can_node.cpp.o[0m
+[100%] [1m[32mLinking CXX executable can_node[0m
+[100%] Built target can_node
+-- Install configuration: ""
+-- Installing: /root/ros2_ws/install/can_test/lib/can_test/can_node
+-- Set non-toolchain portion of runtime path of "/root/ros2_ws/install/can_test/lib/can_test/can_node" to ""
+-- Installing: /root/ros2_ws/install/can_test/share/ament_index/resource_index/package_run_dependencies/can_test
+-- Installing: /root/ros2_ws/install/can_test/share/ament_index/resource_index/parent_prefix_path/can_test
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/environment/ament_prefix_path.sh
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/environment/ament_prefix_path.dsv
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/environment/path.sh
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/environment/path.dsv
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/local_setup.bash
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/local_setup.fish
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/local_setup.sh
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/local_setup.zsh
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/local_setup.dsv
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/package.dsv
+-- Installing: /root/ros2_ws/install/can_test/share/ament_index/resource_index/packages/can_test
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/cmake/can_testConfig.cmake
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/cmake/can_testConfig-version.cmake
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/package.xml

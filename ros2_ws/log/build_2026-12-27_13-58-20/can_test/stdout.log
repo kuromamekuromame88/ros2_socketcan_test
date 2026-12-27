@@ -1,0 +1,19 @@
+[100%] Built target can_node
+-- Install configuration: ""
+-- Up-to-date: /root/ros2_ws/install/can_test/lib/can_test/can_node
+-- Up-to-date: /root/ros2_ws/install/can_test/share/ament_index/resource_index/package_run_dependencies/can_test
+-- Up-to-date: /root/ros2_ws/install/can_test/share/ament_index/resource_index/parent_prefix_path/can_test
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/environment/ament_prefix_path.sh
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/environment/ament_prefix_path.dsv
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/environment/path.sh
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/environment/path.dsv
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/local_setup.bash
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/local_setup.fish
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/local_setup.sh
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/local_setup.zsh
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/local_setup.dsv
+-- Installing: /root/ros2_ws/install/can_test/share/can_test/package.dsv
+-- Up-to-date: /root/ros2_ws/install/can_test/share/ament_index/resource_index/packages/can_test
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/cmake/can_testConfig.cmake
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/cmake/can_testConfig-version.cmake
+-- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/package.xml

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/root/ros2_ws/build/can_test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
