@@ -1,2 +1,2 @@
-./ros2_ws/.vscode/
-./.vscode
+./ros2_ws/.vscode/*
+./.vscode/*
