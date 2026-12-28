@@ -1,6 +1,9 @@
 services:
   ros2:
-    image: ros:lyrical
+    build:
+      context: .
+      dockerfile: Dockerfile
+
     container_name: ros2socketcantest
 
     network_mode: host

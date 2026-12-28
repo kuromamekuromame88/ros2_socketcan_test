@@ -1,0 +1,10 @@
+[0.013s] Invoking command in '/root/ros2_ws/build/can_test': CMAKE_PREFIX_PATH=/opt/ros/lyrical /usr/bin/cmake --build /root/ros2_ws/build/can_test -- -j8 -l8
+[0.074s] [ 50%] [32mBuilding CXX object CMakeFiles/can_node.dir/src/can_node.cpp.o[0m
+[0.523s] [01m[K/root/ros2_ws/src/can_test/src/can_node.cpp:3:10:[m[K [01;31m[Kfatal error: [m[Kcan_msgs/msg/frame.hpp: No such file or directory
+[0.523s]     3 | #include [01;31m[K<can_msgs/msg/frame.hpp>[m[K
+[0.523s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.523s] compilation terminated.
+[0.529s] gmake[2]: *** [CMakeFiles/can_node.dir/build.make:79: CMakeFiles/can_node.dir/src/can_node.cpp.o] Error 1
+[0.529s] gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/can_node.dir/all] Error 2
+[0.529s] gmake: *** [Makefile:146: all] Error 2
+[0.532s] Invoked command in '/root/ros2_ws/build/can_test' returned '2': CMAKE_PREFIX_PATH=/opt/ros/lyrical /usr/bin/cmake --build /root/ros2_ws/build/can_test -- -j8 -l8

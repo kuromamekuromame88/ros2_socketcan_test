@@ -745,6 +745,14 @@ CMakeFiles/can_node.dir/src/can_node.cpp.o: \
  /opt/ros/lyrical/include/rclcpp/rclcpp/parameter_service.hpp \
  /opt/ros/lyrical/include/rclcpp/rclcpp/parameter_descriptor_wrapper.hpp \
  /opt/ros/lyrical/include/rclcpp/rclcpp/node_interfaces/node_parameters_interface.hpp \
+ /opt/ros/lyrical/include/can_msgs/can_msgs/msg/frame.hpp \
+ /opt/ros/lyrical/include/can_msgs/can_msgs/msg/detail/frame__struct.hpp \
+ /opt/ros/lyrical/include/std_msgs/std_msgs/msg/detail/header__struct.hpp \
+ /opt/ros/lyrical/include/can_msgs/can_msgs/msg/detail/frame__builder.hpp \
+ /opt/ros/lyrical/include/can_msgs/can_msgs/msg/detail/frame__traits.hpp \
+ /opt/ros/lyrical/include/std_msgs/std_msgs/msg/detail/header__traits.hpp \
+ /opt/ros/lyrical/include/can_msgs/can_msgs/msg/detail/frame__type_support.hpp \
+ /opt/ros/lyrical/include/can_msgs/can_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
  /root/ros2_ws/src/can_test/include/can_test/SocketCAN.hpp \
  /usr/include/linux/can.h /usr/include/linux/socket.h \
  /usr/include/linux/can/raw.h /usr/include/net/if.h \

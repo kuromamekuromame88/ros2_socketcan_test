@@ -138,6 +138,23 @@ can_node: /opt/ros/lyrical/lib/libstatistics_msgs__rosidl_typesupport_introspect
 can_node: /opt/ros/lyrical/lib/libstatistics_msgs__rosidl_typesupport_introspection_cpp.so
 can_node: /opt/ros/lyrical/lib/libstatistics_msgs__rosidl_typesupport_cpp.so
 can_node: /opt/ros/lyrical/lib/libstatistics_msgs__rosidl_generator_py.so
+can_node: /opt/ros/lyrical/lib/libstatistics_msgs__rosidl_typesupport_c.so
+can_node: /opt/ros/lyrical/lib/libstatistics_msgs__rosidl_generator_c.so
+can_node: /opt/ros/lyrical/lib/libtracetools.so
+can_node: /opt/ros/lyrical/lib/librcl_logging_interface.so
+can_node: /opt/ros/lyrical/lib/libcan_msgs__rosidl_typesupport_introspection_c.so
+can_node: /opt/ros/lyrical/lib/libcan_msgs__rosidl_typesupport_fastrtps_cpp.so
+can_node: /opt/ros/lyrical/lib/libcan_msgs__rosidl_typesupport_fastrtps_c.so
+can_node: /opt/ros/lyrical/lib/libcan_msgs__rosidl_typesupport_introspection_cpp.so
+can_node: /opt/ros/lyrical/lib/libcan_msgs__rosidl_typesupport_cpp.so
+can_node: /opt/ros/lyrical/lib/libcan_msgs__rosidl_generator_py.so
+can_node: /opt/ros/lyrical/lib/libcan_msgs__rosidl_typesupport_c.so
+can_node: /opt/ros/lyrical/lib/libcan_msgs__rosidl_generator_c.so
+can_node: /opt/ros/lyrical/lib/libstd_msgs__rosidl_typesupport_introspection_c.so
+can_node: /opt/ros/lyrical/lib/libstd_msgs__rosidl_typesupport_fastrtps_cpp.so
+can_node: /opt/ros/lyrical/lib/libstd_msgs__rosidl_typesupport_fastrtps_c.so
+can_node: /opt/ros/lyrical/lib/libstd_msgs__rosidl_typesupport_introspection_cpp.so
+can_node: /opt/ros/lyrical/lib/libstd_msgs__rosidl_typesupport_cpp.so
 can_node: /opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_c.so
 can_node: /opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_cpp.so
 can_node: /opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_c.so
@@ -152,17 +169,15 @@ can_node: /opt/ros/lyrical/lib/librosidl_typesupport_introspection_c.so
 can_node: /opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_typesupport_cpp.so
 can_node: /opt/ros/lyrical/lib/librosidl_typesupport_cpp.so
 can_node: /opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_generator_py.so
-can_node: /opt/ros/lyrical/lib/libstatistics_msgs__rosidl_typesupport_c.so
+can_node: /opt/ros/lyrical/lib/libstd_msgs__rosidl_typesupport_c.so
 can_node: /opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_typesupport_c.so
 can_node: /opt/ros/lyrical/lib/librosidl_typesupport_c.so
 can_node: /opt/ros/lyrical/lib/librcpputils.so
-can_node: /opt/ros/lyrical/lib/libstatistics_msgs__rosidl_generator_c.so
+can_node: /opt/ros/lyrical/lib/libstd_msgs__rosidl_generator_c.so
 can_node: /opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_generator_c.so
 can_node: /opt/ros/lyrical/lib/librosidl_runtime_c.so
-can_node: /opt/ros/lyrical/lib/librosidl_buffer.so
-can_node: /opt/ros/lyrical/lib/libtracetools.so
-can_node: /opt/ros/lyrical/lib/librcl_logging_interface.so
 can_node: /opt/ros/lyrical/lib/librcutils.so
+can_node: /opt/ros/lyrical/lib/librosidl_buffer.so
 can_node: CMakeFiles/can_node.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/root/ros2_ws/build/can_test/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable can_node"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/can_node.dir/link.txt --verbose=$(VERBOSE)

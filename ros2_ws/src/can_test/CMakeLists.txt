@@ -8,6 +8,7 @@ endif()
 # Dependencies
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
+find_package(can_msgs REQUIRED)
 find_package(Threads REQUIRED)
 
 # CAN node
@@ -24,6 +25,7 @@ target_include_directories(can_node PUBLIC
 target_link_libraries(can_node PRIVATE
   rclcpp::rclcpp
   Threads::Threads
+  can_msgs::can_msgs
 )
 
 # Install

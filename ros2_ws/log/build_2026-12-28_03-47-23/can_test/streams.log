@@ -1,0 +1,39 @@
+[0.011s] Invoking command in '/root/ros2_ws/build/can_test': CMAKE_PREFIX_PATH=/opt/ros/lyrical /usr/bin/cmake --build /root/ros2_ws/build/can_test -- -j8 -l8
+[0.042s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[0.238s] -- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)
+[0.267s] -- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+[0.280s] -- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+[0.294s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.305s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.368s] -- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+[0.371s] -- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+[0.401s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.467s] -- Found can_msgs: 2.0.0 (/opt/ros/lyrical/share/can_msgs/cmake)
+[0.590s] -- Configuring done (0.6s)
+[0.611s] -- Generating done (0.0s)
+[0.632s] -- Build files have been written to: /root/ros2_ws/build/can_test
+[0.670s] [ 50%] [32mBuilding CXX object CMakeFiles/can_node.dir/src/can_node.cpp.o[0m
+[7.216s] [100%] [1m[32mLinking CXX executable can_node[0m
+[7.483s] [100%] Built target can_node
+[7.492s] Invoked command in '/root/ros2_ws/build/can_test' returned '0': CMAKE_PREFIX_PATH=/opt/ros/lyrical /usr/bin/cmake --build /root/ros2_ws/build/can_test -- -j8 -l8
+[7.501s] Invoking command in '/root/ros2_ws/build/can_test': CMAKE_PREFIX_PATH=/opt/ros/lyrical /usr/bin/cmake --install /root/ros2_ws/build/can_test
+[7.508s] -- Install configuration: ""
+[7.508s] -- Installing: /root/ros2_ws/install/can_test/lib/can_test/can_node
+[7.511s] -- Set non-toolchain portion of runtime path of "/root/ros2_ws/install/can_test/lib/can_test/can_node" to ""
+[7.511s] -- Installing: /root/ros2_ws/install/can_test/share/ament_index/resource_index/package_run_dependencies/can_test
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/ament_index/resource_index/parent_prefix_path/can_test
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/environment/ament_prefix_path.sh
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/environment/ament_prefix_path.dsv
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/environment/path.sh
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/environment/path.dsv
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/local_setup.bash
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/local_setup.fish
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/local_setup.sh
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/local_setup.zsh
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/local_setup.dsv
+[7.512s] -- Installing: /root/ros2_ws/install/can_test/share/can_test/package.dsv
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/ament_index/resource_index/packages/can_test
+[7.512s] -- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/cmake/can_testConfig.cmake
+[7.513s] -- Up-to-date: /root/ros2_ws/install/can_test/share/can_test/cmake/can_testConfig-version.cmake
+[7.513s] -- Installing: /root/ros2_ws/install/can_test/share/can_test/package.xml
+[7.514s] Invoked command in '/root/ros2_ws/build/can_test' returned '0': CMAKE_PREFIX_PATH=/opt/ros/lyrical /usr/bin/cmake --install /root/ros2_ws/build/can_test

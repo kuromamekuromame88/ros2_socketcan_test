@@ -1,0 +1,20 @@
+FROM ros:lyrical
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+# 必要なパッケージ
+RUN apt-get update && apt-get install -y \
+    iproute2 \
+    can-utils \
+    build-essential \
+    cmake \
+    python3-colcon-common-extensions \
+    ros-lyrical-can-msgs \
+    nano \
+    tree \
+    && rm -rf /var/lib/apt/lists/*
+
+# ROS 2環境を自動で読み込む
+RUN echo "source /opt/ros/lyrical/setup.bash" >> /root/.bashrc
+
+WORKDIR /root/ros2_ws

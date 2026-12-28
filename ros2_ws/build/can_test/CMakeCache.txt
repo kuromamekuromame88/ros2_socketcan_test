@@ -250,7 +250,10 @@ CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 SITE:STRING=taisei-DX-T5
 
 //Path to a library.
-_lib:FILEPATH=/opt/ros/lyrical/lib/libtracetools.so
+_can_msgs_exported_library:FILEPATH=/opt/ros/lyrical/lib/libcan_msgs__rosidl_typesupport_cpp.so
+
+//Path to a library.
+_lib:FILEPATH=/opt/ros/lyrical/lib/libstd_msgs__rosidl_typesupport_fastrtps_cpp.so
 
 //The directory containing a CMake configuration file for ament_cmake.
 ament_cmake_DIR:PATH=/opt/ros/lyrical/share/ament_cmake/cmake
@@ -305,6 +308,9 @@ ament_index_cpp_DIR:PATH=/opt/ros/lyrical/share/ament_index_cpp/cmake
 
 //The directory containing a CMake configuration file for builtin_interfaces.
 builtin_interfaces_DIR:PATH=/opt/ros/lyrical/share/builtin_interfaces/cmake
+
+//The directory containing a CMake configuration file for can_msgs.
+can_msgs_DIR:PATH=/opt/ros/lyrical/share/can_msgs/cmake
 
 //Value Computed by CMake
 can_test_BINARY_DIR:STATIC=/root/ros2_ws/build/can_test
@@ -428,6 +434,9 @@ service_msgs_DIR:PATH=/opt/ros/lyrical/share/service_msgs/cmake
 
 //The directory containing a CMake configuration file for statistics_msgs.
 statistics_msgs_DIR:PATH=/opt/ros/lyrical/share/statistics_msgs/cmake
+
+//The directory containing a CMake configuration file for std_msgs.
+std_msgs_DIR:PATH=/opt/ros/lyrical/share/std_msgs/cmake
 
 //The directory containing a CMake configuration file for tracetools.
 tracetools_DIR:PATH=/opt/ros/lyrical/share/tracetools/cmake
